@@ -1,0 +1,12 @@
+.container {
+  font-family: 'Poppins', sans-serif;
+}
+
+.MuiPaper-root {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  transition: 0.3s;
+}
+
+.MuiPaper-root:hover {
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
