@@ -6,7 +6,7 @@ import Button from '@mui/material/Button';
 import Paper from '@mui/material/Paper';
 import Typography from '@mui/material/Typography';
 import Divider from '@mui/material/Divider';
-import './Calculator.css';
+import './calculator.css';
 
 function Calculator() {
   const [amount, setAmount] = useState('');
